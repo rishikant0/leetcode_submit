@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/rishikant0/leetcode_submit/tree/master/0001-two-sum) |
 | [0076-minimum-window-substring](https://github.com/rishikant0/leetcode_submit/tree/master/0076-minimum-window-substring) |
 | [0169-majority-element](https://github.com/rishikant0/leetcode_submit/tree/master/0169-majority-element) |
 | [0208-implement-trie-prefix-tree](https://github.com/rishikant0/leetcode_submit/tree/master/0208-implement-trie-prefix-tree) |
@@ -123,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/rishikant0/leetcode_submit/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/rishikant0/leetcode_submit/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/rishikant0/leetcode_submit/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/rishikant0/leetcode_submit/tree/master/0018-4sum) |
